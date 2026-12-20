@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080e20" />
+  <meta name="description" content="A living 2027 vision board: seven intentions, one year of becoming." />
+  <title>2027 · A Year of Becoming</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="topbar wrap">
+    <a href="#home" class="wordmark"><span class="wordmark-icon">✦</span> VISION / 2027</a>
+    <nav aria-label="Page navigation"><a href="#board">My vision</a><a href="#letter">Letter to 2027</a></nav>
+    <button class="outline-button compact" id="resetButton" title="Reset your local changes">↺ <span>Reset</span></button>
+  </header>
+  <main id="home">
+    <section class="hero wrap" aria-labelledby="mainTitle">
+      <div class="eyebrow"><span class="eyebrow-line"></span> THE NEXT CHAPTER STARTS HERE <span class="eyebrow-line"></span></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="tiny-tag">MY PERSONAL VISION BOARD</div>
+          <h1 id="mainTitle">A year of <em>becoming.</em><span class="year">2027<span class="dot">.</span></span></h1>
+          <p class="hero-description">Not just what I want to achieve — but who I want to become along the way.</p>
+          <div class="hero-actions"><a class="primary-button" href="#board">Explore my vision <span aria-hidden="true">↗</span></a><button class="text-button" id="sparkButton">✧ A little motivation</button></div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a golden sunrise over a winding mountain path" role="img">
+          <div class="art-sun"></div><div class="art-ring ring-1"></div><div class="art-ring ring-2"></div>
+          <div class="horizon horizon-far"></div><div class="horizon horizon-near"></div>
+          <div class="art-path"></div><span class="art-star star-a">✧</span><span class="art-star star-b">✦</span><span class="art-star star-c">✧</span>
+          <div class="art-caption">SOMEWHERE BETWEEN DREAMING <br>AND DOING, WE BEGIN.</div>
+        </div>
+      </div>
+      <div class="hero-footer"><div><span class="small-kicker">THE THEME</span><strong>Rooted in purpose. Moving with intention.</strong></div><div class="vertical-rule"></div><div><span class="small-kicker">THE PLAN</span><strong>7 intentions · one extraordinary year</strong></div></div>
+    </section>
+    <section class="board-section" id="board" aria-labelledby="boardTitle">
+      <div class="wrap">
+        <div class="section-heading"><div><div class="section-overline">01 / THE VISION</div><h2 id="boardTitle">Seven intentions.<br><em>One direction.</em></h2></div><div class="section-aside">Tap any card to explore the goal and its next steps. Drag cards to rearrange your priorities, or use the arrow controls.</div></div>
+        <div class="progress-shell"><div><span class="progress-overline">YOUR LOCAL PROGRESS</span><div class="progress-title"><strong id="progressCount">0 of 21</strong><span>small steps complete</span></div></div><div class="progress-meter" role="progressbar" aria-valuemin="0" aria-valuemax="21" aria-valuenow="0" aria-label="Small steps completed"><div id="progressFill"></div></div></div>
+        <div class="vision-grid" id="visionGrid" aria-label="Rearrangeable vision board"></div>
+        <p class="board-note"><span>✧</span> Everyone who opens this page starts with the same vision. Their card order and checked steps are saved only in their own browser.</p>
+      </div>
+    </section>
+    <section class="manifesto wrap" id="letter"><div class="section-overline">02 / MY PROMISE TO MYSELF</div><div class="manifesto-grid"><div><h2>Dear <em>2027,</em></h2><div class="little-sun">✺</div></div><div><p class="manifesto-quote">I don't need every day to be perfect. I need to keep showing up — with faith, curiosity, courage, and gratitude.</p><p class="manifesto-quote secondary-quote">I will celebrate progress I can measure, protect the peace I can't, and make room for the people and experiences that matter.</p><div class="signature">With intention, <span>me.</span></div></div></div></section>
+    <section class="closing"><div class="wrap closing-inner"><span class="closing-symbol">✦</span><div><div class="section-overline">03 / A REMINDER</div><h2>Make it meaningful.<br><em>Make it yours.</em></h2><p>One small step today is still a step toward tomorrow.</p></div><button class="primary-button" id="printButton">Save as PDF <span aria-hidden="true">↗</span></button></div></section>
+  </main>
+  <footer class="footer wrap"><span>2027 / A YEAR OF BECOMING</span><span>Made with ChatGPT · Interactive vision board</span><a href="#home">Back to top ↑</a></footer>
+  <dialog id="goalDialog" aria-labelledby="dialogTitle"><div class="dialog-inner"><button class="close" id="closeDialog" aria-label="Close goal">×</button><div class="dialog-kicker" id="dialogKicker"></div><div class="dialog-icon" id="dialogIcon"></div><h2 id="dialogTitle"></h2><p id="dialogLead"></p><div class="steps-heading">THREE SMALL STEPS</div><div id="dialogSteps" class="dialog-steps"></div><div class="dialog-bottom"><span>Progress is personal. Check off what you've done.</span><button id="dialogDone" class="primary-button">Done ✓</button></div></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
